@@ -27,7 +27,7 @@ This page gives an executive overview of total budget, actual spending, budget v
 #### *🎛️ Slicers & KPI Cards*
 Includes *4 Slicers* (Fiscal Year, Department, Account Category, Payment Mode) and *7 KPI Cards* showing Total Actual (33.27M), Average of Amount (58K), Budget Utilization % (74.59%), Total Budget (44.61M), Budget Variance (11.34M), Count of Transactions (573), and Top Vendor (Airtel Business).
 
-![Page 1 KPI Cards and Slicers]()
+![Page 1 KPI Cards and Slicers](https://github.com/ghoshanapatil511/Budget-vs-Actual-Financial-Performance-Dashboard/blob/main/Financial%20Budget%20vs%20Actual%20analysis.png)
 
 #### *🍩 Total Actual and Total Budget by Account Category (Donut Chart)*
 Displays the share of actual expenditure compared to budgeted allocation across different accounting categories.
