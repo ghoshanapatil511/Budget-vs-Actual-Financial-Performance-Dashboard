@@ -1,0 +1,16 @@
+﻿AccountID,AccountName,AccountType,AccountCategory
+4001,Product Sales,Revenue,Operating Revenue
+4002,Service Income,Revenue,Operating Revenue
+4003,Subscription Income,Revenue,Operating Revenue
+5001,Salaries & Wages,Expense,Personnel
+5002,Employee Benefits,Expense,Personnel
+5003,Recruitment & Training,Expense,Personnel
+5101,Rent & Utilities,Expense,Facilities
+5102,Office Supplies,Expense,Facilities
+5103,Repairs & Maintenance,Expense,Facilities
+5201,Advertising & Promotion,Expense,Marketing
+5202,Travel & Conveyance,Expense,Administration
+5301,Software & Licenses,Expense,Technology
+5302,Hardware & Equipment,Expense,Technology
+5401,Professional Fees,Expense,Administration
+5402,Insurance,Expense,Administration
