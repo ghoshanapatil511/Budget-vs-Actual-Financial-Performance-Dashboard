@@ -32,7 +32,7 @@ Includes *4 Slicers* (Fiscal Year, Department, Account Category, Payment Mode) a
 #### *🍩 Total Actual and Total Budget by Account Category (Donut Chart)*
 Displays the share of actual expenditure compared to budgeted allocation across different accounting categories.
 
-![Total Actual and Total Budget by Account Category](screenshots/p1_donut_account_category.png)
+![Total Actual and Total Budget by Account Category](https://github.com/ghoshanapatil511/Budget-vs-Actual-Financial-Performance-Dashboard/blob/main/Account%20%26%20Expence%20Analysis.png)
 
 #### *📊 Total Budget, Total Actual and Budget Variance by Year (Combo Chart)*
 Tracks annual budget versus actual spending alongside the year-over-year budget variance trend.
